@@ -1,0 +1,101 @@
+account_id,collection_status,debt_amount,total_pagado_reciente,data_quality_status
+ACC-95163310,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-34677502,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-55037312,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-79456832,OPEN,251690.0,251690.0,FAIL: Deuda saldada en gap de tiempo
+ACC-95657425,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-21544032,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-98928339,OPEN,2162373.0,2162373.0,FAIL: Deuda saldada en gap de tiempo
+ACC-73412288,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-90300383,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-56019110,OPEN,3143972.0,3143972.0,FAIL: Deuda saldada en gap de tiempo
+ACC-31254313,OPEN,1690337.0,1690337.0,FAIL: Deuda saldada en gap de tiempo
+ACC-76965647,OPEN,1031765.0,1031765.0,FAIL: Deuda saldada en gap de tiempo
+ACC-68269090,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-67605156,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-33543180,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-90456086,OPEN,120187.0,120187.0,FAIL: Deuda saldada en gap de tiempo
+ACC-78170946,OPEN,1916511.0,1916511.0,FAIL: Deuda saldada en gap de tiempo
+ACC-43967435,OPEN,4012773.0,4012773.0,FAIL: Deuda saldada en gap de tiempo
+ACC-83069973,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-23931862,OPEN,3465763.0,3465763.0,FAIL: Deuda saldada en gap de tiempo
+ACC-43868504,OPEN,4386386.0,4386386.0,FAIL: Deuda saldada en gap de tiempo
+ACC-78647924,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-38323696,OPEN,1829148.0,1829148.0,FAIL: Deuda saldada en gap de tiempo
+ACC-38224955,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-30139332,OPEN,4453908.0,4453908.0,FAIL: Deuda saldada en gap de tiempo
+ACC-45250223,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-89442022,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-14716821,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-54870151,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-97336599,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-31231465,OPEN,4935679.0,4935679.0,FAIL: Deuda saldada en gap de tiempo
+ACC-92937143,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-55924996,OPEN,4950184.0,4950184.0,FAIL: Deuda saldada en gap de tiempo
+ACC-57209744,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-91649223,OPEN,4820773.0,4820773.0,FAIL: Deuda saldada en gap de tiempo
+ACC-41050470,OPEN,2445302.0,2445302.0,FAIL: Deuda saldada en gap de tiempo
+ACC-25670374,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-29893446,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-74445219,OPEN,4781062.0,4781062.0,FAIL: Deuda saldada en gap de tiempo
+ACC-57765706,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-43694678,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-39616686,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-79564622,OPEN,908342.0,908342.0,FAIL: Deuda saldada en gap de tiempo
+ACC-82254889,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-92118283,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-76329708,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-68731298,OPEN,3288877.0,3288877.0,FAIL: Deuda saldada en gap de tiempo
+ACC-32102296,OPEN,3129737.0,3129737.0,FAIL: Deuda saldada en gap de tiempo
+ACC-61154160,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-56006072,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-79016996,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-91935535,OPEN,4265642.0,4265642.0,FAIL: Deuda saldada en gap de tiempo
+ACC-67926279,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-78513743,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-25971358,OPEN,3371959.0,3371959.0,FAIL: Deuda saldada en gap de tiempo
+ACC-82351385,OPEN,2169751.0,2169751.0,FAIL: Deuda saldada en gap de tiempo
+ACC-91643527,OPEN,3738787.0,3738787.0,FAIL: Deuda saldada en gap de tiempo
+ACC-51472936,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-82632669,OPEN,0.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-96644847,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-88340772,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-93169754,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-27378573,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-16217687,OPEN,2509234.0,2509234.0,FAIL: Deuda saldada en gap de tiempo
+ACC-80766722,OPEN,192654.0,192654.0,FAIL: Deuda saldada en gap de tiempo
+ACC-42140699,OPEN,4481338.0,4481338.0,FAIL: Deuda saldada en gap de tiempo
+ACC-84482819,OPEN,377744.0,377744.0,FAIL: Deuda saldada en gap de tiempo
+ACC-72418641,OPEN,4214505.0,4214505.0,FAIL: Deuda saldada en gap de tiempo
+ACC-88091794,OPEN,4521928.0,4521928.0,FAIL: Deuda saldada en gap de tiempo
+ACC-41941926,OPEN,3339660.0,3339660.0,FAIL: Deuda saldada en gap de tiempo
+ACC-54261273,OPEN,4245714.0,4245714.0,FAIL: Deuda saldada en gap de tiempo
+ACC-81598355,OPEN,4648477.0,4648477.0,FAIL: Deuda saldada en gap de tiempo
+ACC-83161903,OPEN,3884130.0,3884130.0,FAIL: Deuda saldada en gap de tiempo
+ACC-78241063,OPEN,2179783.0,2179783.0,FAIL: Deuda saldada en gap de tiempo
+ACC-43132676,OPEN,1179962.0,1179962.0,FAIL: Deuda saldada en gap de tiempo
+ACC-61480716,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-18410320,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-78025203,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-83924215,OPEN,202296.0,202296.0,FAIL: Deuda saldada en gap de tiempo
+ACC-56308024,OPEN,4502220.0,4502220.0,FAIL: Deuda saldada en gap de tiempo
+ACC-74751724,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-95059992,OPEN,1716873.0,1716873.0,FAIL: Deuda saldada en gap de tiempo
+ACC-48401361,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-51678005,OPEN,4667117.0,4667117.0,FAIL: Deuda saldada en gap de tiempo
+ACC-82325079,OPEN,4390543.0,4390543.0,FAIL: Deuda saldada en gap de tiempo
+ACC-34856206,OPEN,3380621.0,3380621.0,FAIL: Deuda saldada en gap de tiempo
+ACC-38712352,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-25760335,OPEN,487571.0,487571.0,FAIL: Deuda saldada en gap de tiempo
+ACC-39872594,OPEN,4018387.0,4018387.0,FAIL: Deuda saldada en gap de tiempo
+ACC-75090308,OPEN,3150495.0,3150495.0,FAIL: Deuda saldada en gap de tiempo
+ACC-17806355,OPEN,4253699.0,4253699.0,FAIL: Deuda saldada en gap de tiempo
+ACC-63962480,OPEN,4999441.0,4999441.0,FAIL: Deuda saldada en gap de tiempo
+ACC-57292563,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-76088326,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-88295288,OPEN,2548765.0,2548765.0,FAIL: Deuda saldada en gap de tiempo
+ACC-58092785,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-38222897,OPEN,999.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-22861150,OPEN,2329433.0,2329433.0,FAIL: Deuda saldada en gap de tiempo
+ACC-93104274,OPEN,500.0,0.0,FAIL: Anomalía de Saldo Mínimo/Cero
+ACC-31288319,OPEN,3155274.0,3155274.0,FAIL: Deuda saldada en gap de tiempo
